@@ -1,0 +1,8 @@
+# Change these values for a new project. Every page reads them from here.
+app_name: "My Video Publisher"
+contact_email: "camillelucasfr@gmail.com"
+owner: "an independent creator"
+last_updated: "14 December 2026"
+
+exclude:
+  - README.md
